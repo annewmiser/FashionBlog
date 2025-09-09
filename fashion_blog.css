@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    color: #000;
+    background-color: #f1f1f1;
+    line-height: 1.5;
+    font-family: "Open Sans", sans-serif;
+    ;
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: "Oswald", sans-serif;
+        margin: 10px 0;
+        font-weight: 400;
+    }
+
+    p {
+        font-size: 15px;
+        margin: 15px 0;
+    }
+
+    hr {
+        margin: 20px 0;
+        border-top: 1px solid #eee;
+        overflow: visible;
+    }
+
+    h4 {
+        font-size: 20px;
+    }
+}
+
+.container_main {
+    /*container main*/
+    margin: 0 auto;
+    max-width: 1600px;
+}
+
+.container_grid {
+    /*container grid*/
+    padding: 0.5rem 1rem;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+}
+
+/* start menu */
+.menu {
+    width: 100%;
+    height: auto;
+    background-color: #000;
+    display: none;
+
+    a {
+        display: inline-block;
+        padding: 0.5rem 1rem;
+        color: #f1f1f1;
+        text-align: center;
+
+        i {
+            font-size: 16px;
+            font-weight: bold;
+        }
+    }
+
+    a:hover {
+        background-color: #eee;
+        color: #000;
+    }
+}
+
+/* End menu */
+/* start header */
+header {
+    padding: 3rem 1rem;
+    text-align: center;
+    background-color: #FFF;
+    max-width: 100%;
+
+    span {
+        padding: 0 0.5rem;
+        color: #FFF;
+        background-color: #000;
+        font-weight: 400;
+    }
+}
+
+/* End header */
+/* start Banner */
+.container_banner {
+    position: relative;
+    display: block;
+    width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+
+.text_banner {
+    padding: 12px 24px;
+    position: absolute;
+    color: #FFF;
+    top: 50%;
+    left: 0;
+    transform: translate(0%, -50%);
+    letter-spacing: 4px;
+}
+
+.text_banner h1:nth-child(2) {
+    display: none;
+}
+
+.btn_sub {
+    font-size: 18px;
+    padding: 12px 24px;
+    border: none;
+    font-family: "Oswald", sans-serif;
+    background-color: #FFF;
+    opacity: 0.60;
+    cursor: pointer;
+}
+
+.btn_sub:hover {
+    opacity: 0.9;
+}
+
+/* Start show */
+.containee_sub {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 100px;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    overflow: auto;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.4);
+    animation: fade;
+    animation-duration: 0.5s;
+    opacity: 1;
+}
+
+@keyframes fade {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+
+.content_sub {
+    background-color: #FFF;
+    margin: auto;
+    width: 600px;
+    padding: 2rem;
+}
+
+.text_content {
+    padding: 0.15px 0.5rem;
+
+    .text_closse {
+        display: flex;
+        justify-content: space-between;
+
+        span {
+            cursor: pointer;
+
+            i {
+                padding: 0.5rem 1rem;
+            }
+
+            i:hover {
+                background-color: #eee;
+            }
+        }
+    }
+
+    input {
+        display: block;
+        width: 100%;
+        padding: 0.5rem;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        display: block;
+        width: 100%;
+        color: #FFF;
+        background-color: #F44336;
+        padding: 12px 24px;
+        margin-bottom: 1rem;
+        border: none;
+        font-family: "Open Sans", sans-serif;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        color: #000;
+        background-color: #eee;
+    }
+}
+
+/* End show */
+/* End Banner */
+/* container left */
+/* start Card */
+.container_card {
+    margin: 1rem;
+    padding: 12px 24px;
+    background-color: #FFF;
+
+    h3,
+    h5 {
+        text-align: center;
+    }
+}
+
+.container_like {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px;
+
+    button {
+        padding: 0.5rem 1rem;
+        font-size: 15px;
+        border: 1px solid #ccc;
+    }
+}
+
+.like {
+    background-color: #FFF;
+    cursor: pointer;
+}
+
+.like:hover {
+    background-color: #eee;
+}
+
+.replies {
+    background-color: #000;
+    color: #FFF;
+    cursor: pointer;
+
+    span {
+        padding: 0 0.5rem;
+        background-color: #FFF;
+        color: #000;
+    }
+}
+
+.replies:hover {
+    background-color: #eee;
+    color: #000;
+}
+
+.container_showflex {
+    margin-bottom: 1rem;
+}
+
+.show_text span {
+    font-size: 15px;
+    opacity: 0.60;
+}
+
+.show_text h4 {
+    font-size: 20px;
+}
+
+/* End Card */
+/* container left */
+
+/* container right */
+.container_myname {
+    margin: 1rem;
+}
+
+.myname_text {
+    padding: 0.15px 1rem;
+    color: #FFF;
+    background-color: #000;
+}
+
+.container_myname ul li {
+    background-color: #FFf;
+    list-style-type: none;
+    padding: 1rem;
+    color: #000;
+}
+
+.container_gar {
+    display: flex;
+}
+
+.content_Subscribe {
+    background-color: #FFf;
+
+    input {
+        padding: 0.5rem;
+        width: 100%;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        width: 100%;
+        border: none;
+        background-color: #F44336;
+        color: #FFF;
+        padding: 0.5rem 1rem;
+        opacity: 1;
+    }
+
+    button:hover {
+        background-color: #ccc;
+        color: #000;
+    }
+}
+
+.iconhover i:hover {
+    opacity: 0.60;
+}
+
+/* container right */
+
+
+footer {
+    padding: 2rem;
+    background-color: #616161;
+    color: #fff;
+
+    .totop {
+        display: inline-block;
+        text-align: center;
+        vertical-align: middle;
+        padding: 12px 24px;
+        margin-bottom: 1rem;
+        background-color: #000;
+        color: #fff;
+        text-decoration: none;
+        font-size: 15px;
+    }
+
+    .totop:hover {
+        color: #000;
+        background-color: #ccc;
+    }
+}

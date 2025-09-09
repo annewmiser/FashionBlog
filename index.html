@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fashion_blog</title>
+    <link rel="stylesheet" href="fashion_blog.css">
+    <link rel="stylesheet" href="responfashion_blog.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Karma:wght@300;400;500;600;700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Karma:wght@300;400;500;600;700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <script src="fashion_blog.js"></script>
+    <!-- start menu -->
+    <div class="menu">
+        <div class="logo">
+            <a href="#"><i class="material-icons">&#xe88a;</i></a>
+            <a href="#"><i class="material-icons">&#xe853;</i></a>
+            <a href="#"><i class="material-icons">&#xe003;</i></a>
+            <a href="#"><i class="material-icons">&#xe859;</i></a>
+            <a href="#"><i class="material-icons">&#xe439;</i></a>
+            <a href="#"><i class="material-icons">&#xeb3c;</i></a>
+        </div>
+        <a href="#"><i class="material-icons">&#xe8b6;</i></a>
+    </div>
+    <!-- End menu -->
+    <!-- Container main -->
+    <div class="container_main">
+        <!-- start header -->
+        <header>
+            <h1 style="font-size: 48px;"><b>JANE BLOGLIFE</b></h1>
+            <h6 style="font-size: 16px;">Welcome to the blog of <span>Jane's world</span></h6>
+        </header>
+        <!-- End header -->
+        <!-- start Bannner -->
+        <div class="container_banner">
+            <img src="https://www.w3schools.com/w3images/jane.jpg" alt="" width="1600" height="1060">
+            <div class="text_banner">
+                <h1 style="font-size: 36px;">Jane's</h1>
+                <h1 style="font-size: 64px;"><b>FASHION BLOG</b></h1>
+                <h6><button class="btn_sub"
+                        onclick="document.getElementById('showsub').style.display='block'">SUBSCRIBE</button></h6>
+            </div>
+        </div>
+        <!-- End Bannner -->
+        <!-- container mian grid -->
+        <div class="container_grid">
+            <!-- caontainer left -->
+            <div class="container_left">
+                <!-- Card 1  -->
+                <div class="container_card">
+                    <h3 style="font-size: 24px;">TITLE HEADING</h3>
+                    <h5 style="font-size: 18px;">Title description, <span style="opacity: 0.60;">May 2, 2016</span></h5>
+                    <img src="https://www.w3schools.com/w3images/girl_hat.jpg" alt="" width="100%"
+                        style="padding: 1rem 0;">
+                    <p><strong>More Hats!</strong> I am crazy about hats these days. Some text about this blog entry.
+                        Fashion fashion and mauris neque quam,
+                        fermentum ut nisl vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod placerat.
+                        Vivamus porttitor magna enim,
+                        ac accumsan tortor cursus at. Phasellus sed ultricies mi non congue ullam corper. Praesent
+                        tincidunt sedtellus ut rutrum.
+                        Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.
+                    </p>
+                    <p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do
+                        eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                        Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+                    <div class="container_like">
+                        <button class="like" onclick="likeFuntion(this)"><b><i class="material-icons"
+                                    style="font-size: 14px;">&#xe8dc;</i> Liked</b></button>
+                        <button class="replies" onclick="myFunction('demo1')" id="myBtn"><b>Replies</b>
+                            <span>1</span></button>
+                    </div>
+
+                    <div class="container_show" id="demo1" style="display: none;">
+                        <hr>
+                        <div class="container_showflex">
+                            <div class="show_img">
+                                <img src="https://www.w3schools.com/w3images/avatar_smoke.jpg" alt="" width="90px">
+                            </div>
+                            <div class="show_text">
+                                <h4>George <span>May 3, 2015, 6:32 PM</span></h4>
+                                <p>Great blog post! Following</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 1  -->
+                <!-- Card 2 -->
+                <div class="container_card">
+                    <h3 style="font-size: 24px;">TITLE HEADING</h3>
+                    <h5 style="font-size: 18px;">Title description, <span style="opacity: 0.60;">April 23, 2016</span>
+                    </h5>
+                    <img src="https://www.w3schools.com/w3images/man_hat.jpg" alt="" width="100%"
+                        style="padding: 1rem 0;">
+                    <p><strong>Hats! </strong> The trend this summer is hats for men!</p>
+                    <p>Some text about this blog entry. Fashion fashion and mauris neque quam,
+                        fermentum ut nisl vitae, convallis maximus nisl. Sed mattis nunc id lorem
+                        euismod placerat. Vivamus porttitor magna enim, ac accumsan tortor cursus at.
+                        Phasellus sed ultricies mi non congue ullam corper. Praesent tincidunt sedtellus
+                        ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida
+                        diam non fringilla.</p>
+                    <div class="container_like">
+                        <button class="like" onclick="likeFuntion(this)"><b><i class="material-icons"
+                                    style="font-size: 14px;">&#xe8dc;</i> Liked</b></button>
+                        <button class="replies" onclick="myFunction('demo2')" id="myBtn"><b>Replies</b>
+                            <span>2</span></button>
+                    </div>
+
+                    <div class="container_show" id="demo2" style="display: none;">
+                        <hr>
+                        <div class="container_showflex">
+                            <div class="show_img">
+                                <img src="https://www.w3schools.com/w3images/girl_train.jpg" alt="" width="90px">
+                            </div>
+                            <div class="show_text">
+                                <h4>Amber <span>April 26, 2015, 10:52 PM</span></h4>
+                                <p>Love your blog page! Simply the best! Lorem ipsum dolor sit amet, consectetur
+                                    adipiscing elit,
+                                    sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                            </div>
+                        </div>
+                        <div class="container_showflex">
+                            <div class="show_img">
+                                <img src="https://www.w3schools.com/w3images/girl.jpg" alt="" width="90px">
+                            </div>
+                            <div class="show_text">
+                                <h4>Angie <span>April 23, 2015, 9:12 PM</span></h4>
+                                <p>Love hats!!</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Card 2  -->
+                <!-- Card 3 -->
+                <div class="container_card">
+                    <h3 style="font-size: 24px;">TITLE HEADING</h3>
+                    <h5 style="font-size: 18px;">Title description, <span style="opacity: 0.60;">April 7, 2016</span>
+                    </h5>
+                    <img src="https://www.w3schools.com/w3images/runway.jpg" alt="" width="100%"
+                        style="padding: 1rem 0;">
+                    <p><strong>Dont miss! </strong>The runway in New York City this weekend is gonna be legendary!</p>
+                    <p>Some text about this blog entry. Fashion fashion and mauris neque quam, fermentum ut nisl vitae,
+                        convallis maximus nisl.
+                        Sed mattis nunc id lorem euismod placerat. Vivamus porttitor magna enim, ac accumsan tortor
+                        cursus at. Phasellus sed
+                        ultricies mi non congue ullam corper. Praesent tincidunt sedtellus ut rutrum. Sed vitae justo
+                        condimentum, porta lectus vitae,
+                        ultricies congue gravida diam non fringilla.</p>
+                    <div class="container_like">
+                        <button class="like" onclick="likeFuntion(this)"><b><i class="material-icons"
+                                    style="font-size: 14px;">&#xe8dc;</i> Liked</b></button>
+                        <button class="replies" onclick="myFunction('demo3')" id="myBtn"><b>Replies</b>
+                            <span>3</span></button>
+                    </div>
+
+                    <div class="container_show" id="demo3" style="display: none;">
+                        <hr>
+                        <div class="container_showflex">
+                            <div class="show_img">
+                                <img src="https://www.w3schools.com/w3images/girl_mountain.jpg" alt="" width="90px">
+                            </div>
+                            <div class="show_text">
+                                <h4>Jane <span>April 10, 2015, 7:22 PM</span></h4>
+                                <p>That was a great runway show! Thanks for everything.</p>
+                            </div>
+                        </div>
+                        <div class="container_showflex">
+                            <div class="show_img">
+                                <img src="https://www.w3schools.com/w3images/boy.jpg" alt="" width="90px">
+                            </div>
+                            <div class="show_text">
+                                <h4>John <span>April 8, 2015, 10:32 PM</span></h4>
+                                <p>Keep up the GREAT work! I am cheering for you!! Lorem ipsum dolor sit amet,
+                                    consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+                            </div>
+                        </div>
+                        <div class="container_showflex">
+                            <div class="show_img">
+                                <img src="https://www.w3schools.com/w3images/girl_hood.jpg" alt="" width="90px">
+                            </div>
+                            <div class="show_text">
+                                <h4>Anja <span>April 7, 2015, 9:12 PM</span></h4>
+                                <p>Cant wait for the runway to start!</p>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+                <!-- Card 3  -->
+            </div>
+            <!-- caontainer left -->
+
+            <!-- container right -->
+            <div class="container_right">
+                <div class="container_myname">
+                    <img src="https://www.w3schools.com/w3images/avatar_girl2.jpg" alt=""
+                        style="width: 100%; filter: grayscale(75%);">
+                    <div class="myname_text">
+                        <h4>My Name</h4>
+                        <p>Just me, myself and I, exploring the universe of uknownment. I have a heart of love and a
+                            interest of lorem ipsum and mauris neque quam blog. I want to share my world with you.</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="container_myname">
+                    <div class="container_prop" style="padding: 0.5rem 1rem; color: #FFF;
+                    background-color: #000;">
+                        <h4>Popular Posts</h4>
+                    </div>
+                    <ul>
+                        <li>
+                            <img src="https://www.w3schools.com/w3images/avatar_smoke.jpg" alt=""
+                                style="width: 50px; margin-right: 1rem; float: left;">
+                            <span style="font-size: 18px;">Denim</span><br>
+                            <span style="font-size: 15px;">Sed mattis nunc</span>
+                        </li>
+                        <li>
+                            <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt=""
+                                style="width: 50px; margin-right: 1rem; float: left;">
+                            <span style="font-size: 18px;">Sweaters</span><br>
+                            <span style="font-size: 15px;">Praes tinci sed</span>
+                        </li>
+                        <li>
+                            <img src="https://www.w3schools.com/w3images/workshop.jpg" alt=""
+                                style="width: 50px; margin-right: 1rem; float: left;">
+                            <span style="font-size: 18px;">Workshop</span><br>
+                            <span style="font-size: 15px;">Ultricies congue</span>
+                        </li>
+                        <li>
+                            <img src="https://www.w3schools.com/w3images/avatar_smoke.jpg" alt=""
+                                style="width: 50px; margin-right: 1rem; float: left;">
+                            <span style="font-size: 18px;">Trends</span><br>
+                            <span style="font-size: 15px;">Ultricies congue</span>
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="container_myname">
+                    <div class="container_prop" style="padding: 0.5rem 1rem; color: #FFF;
+                    background-color: #000;">
+                        <h4>Advertise</h4>
+                    </div>
+                    <div style="padding: 0.15px 1rem; background-color: #FFF;">
+                        <div
+                            style="height: 200px; margin: 1rem 0; padding: 0.15px 1rem; background-color: #f1f1f1; text-align: center; position: relative;">
+                            <span
+                                style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">Your
+                                AD Here</span>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div class="container_myname">
+                    <div class="container_prop" style="padding: 0.5rem 1rem; color: #FFF;
+                    background-color: #000;">
+                        <h4>Tags</h4>
+                    </div>
+                    <p style="padding:0.5rem 1rem ; background-color: #FFF;">
+                        <span
+                            style="font-size: 15px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #000;color: #FFF; display: inline-block;">Fashion</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">New
+                            York</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">London</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">Hats</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">NORWAY</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">Sweaters</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">Ideas</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">Deals</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">Accessories</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">News</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">Clothing</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">Shopping</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">Jeans</span>
+                        <span
+                            style="font-size: 12px; margin-bottom:1rem;padding: 0 0.5rem;background-color: #f1f1f1;color: #000; display: inline-block;text-align: center;">Trends</span>
+                    </p>
+                </div>
+                <hr>
+                <div class="container_myname">
+                    <div class="container_prop" style="padding: 0.5rem 1rem; color: #FFF;
+                    background-color: #000;">
+                        <h4>Inspiration</h4>
+                    </div>
+                    <div class="container_gar">
+                        <div class="img_left" style="width: 49.99999%; padding:0 0.5rem ;">
+                            <p><img src="https://www.w3schools.com/w3images/jeans.jpg" alt="" width="100%"></p>
+                            <p><img src="https://www.w3schools.com/w3images/team1.jpg" alt="" width="100%"></p>
+                        </div>
+                        <div class="img_right" style="width: 49.99999%; padding:0 0.5rem ">
+                            <p><img src="https://www.w3schools.com/w3images/avatar_hat.jpg" alt="" width="100%"></p>
+                            <p><img src="https://www.w3schools.com/w3images/team4.jpg" alt="" width="100%"></p>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div class="container_myname">
+                    <div class="container_prop" style="padding: 0.5rem 1rem; color: #FFF;
+                    background-color: #000;">
+                        <h4>Follow Me</h4>
+                    </div>
+                    <div style="padding: 0.5rem 1rem; background-color: #FFF; font-size: 24px; cursor: default;"
+                        class="iconhover">
+                        <i class="material-icons">&#xe88a;</i>
+                        <i class="material-icons">&#xe853;</i>
+                        <i class="material-icons">&#xe003;</i>
+                        <i class="material-icons">&#xe859;</i>
+                        <i class="material-icons">&#xe439;</i>
+                        <i class="material-icons">&#xeb3c;</i>
+                    </div>
+                </div>
+                <hr>
+                <div class="container_myname">
+                    <div class="container_prop" style="padding: 0.5rem 1rem; color: #FFF;
+                    background-color: #000;">
+                        <h4>Subscribe</h4>
+                    </div>
+                    <div class="content_Subscribe">
+                        <p>Enter your e-mail below and get notified on the latest blog posts.</p>
+                        <p><input type="text" placeholder="Enter e-mail"></p>
+                        <p><button class="btn_sub" onclick="document.getElementById('showsub').style.display='block'"
+                                style="text-align: center;">Subscribe</button>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- container right -->
+
+        <footer>
+            <a href="" class="totop"><i class="material-icons" style="font-size: 14px;">&#xe5d8;</i> To the top</a>
+            <p>Powered by <a href="#" style="color: #fff;">w3.css</a></p>
+        </footer>
+
+        <!-- start showsub -->
+        <div class="containee_sub" id="showsub">
+            <div class="content_sub">
+                <div class="text_content">
+                    <div class="text_closse">
+                        <h1 style="font-size: 30px; letter-spacing:4px;">SUBSCRIBE</h1>
+                        <span><i class="material-icons"
+                                onclick="document.getElementById('showsub').style.display='none'"
+                                style="font-weight: bold;">&#xe5cd;</i></span>
+                    </div>
+                    <p>Join my mailing list to receive updates on the latest blog posts and other things.</p>
+                    <p><input type="text" placeholder="Enter e-mail"></p>
+                    <button onclick="document.getElementById('showsub').style.display='none'">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <!-- End showsub -->
+    </div>
+</body>
+
+</html>
